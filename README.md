@@ -43,7 +43,8 @@ Python project designed to automate educational platform planning activities.
 - ✅ Automatic navigation to the next pending lesson;
 - ✅ Automatic progression to the next subject;
 - ✅ Full execution until all planning activities are completed.
-Automação-PlanejamentoDoProfessor_Python
+
+https://github.com/fabiupontopy/Automacao-PlanejamentoDoProfessor_Python
 
 ### 🏢 System Preparation Automation
 
@@ -57,7 +58,8 @@ Python automation project developed to prepare the daily working environment aut
 - ✅ Open WhatsApp Web automatically;
 - ✅ Perform automatic authentication;
 - ✅ Leave all systems ready for immediate use.
-Automacao-OlistTiny-Qive-WhatsAppWeb_Python
+
+https://github.com/fabiupontopy/Automacao-OlistTiny-Qive-WhatsAppWeb_Python
 
 ---
 
