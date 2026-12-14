@@ -4,7 +4,7 @@ I am passionate about software development, process automation, and creating sol
 
 ---
 
-## ♦ Languages
+## ♦ Programming Language
 
 <div align="center">
 
