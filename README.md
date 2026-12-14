@@ -23,8 +23,6 @@ I am passionate about software development, process automation, and creating sol
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 
 ---
-<div align="center">
-<br>
   
 ## → Featured Projects
 
