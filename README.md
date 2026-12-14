@@ -4,7 +4,19 @@ I am passionate about software development, process automation, and creating sol
 
 ---
 
-## 🚀 Technologies & Tools
+## ♦ Languages
+
+<div align="center">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="50" alt="Python" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="50" alt="HTML5" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="50" alt="C++" />
+
+</div>
+
+---
+
+## ♦ Technologies & Tools
 
 <div align="center">
 
@@ -17,19 +29,7 @@ I am passionate about software development, process automation, and creating sol
 
 ---
 
-## 💻 Languages
-
-<div align="center">
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="50" alt="Python" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="50" alt="HTML5" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="50" alt="C++" />
-
-</div>
-
----
-
-## 🌟 Featured Projects
+## → Featured Projects
 
 ### 📚 Teacher Planning Automation
 
@@ -73,9 +73,6 @@ https://linkedin.com/in/fabio-junior-py/
 
 ---
 
-<div align="center">
-
-⭐ Thanks for visiting my profile!
 
 </div>
 <!--
