@@ -1,3 +1,5 @@
+<br>
+
 ## Hello! I'm **Fábio Júnior**, a **Software Engineering Student** and technology enthusiast.
 
 I am passionate about software development, process automation, and creating solutions that improve productivity and efficiency.
@@ -6,25 +8,23 @@ I am passionate about software development, process automation, and creating sol
 
 ## → Programming Language
 
-<div align="center">
-<br>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
 
 ---
 
 ## → Technologies & Tools
 
-<div align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=vscode&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<img src="https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white" alt="PyCharm" />
 
-</div>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 
 ---
 
@@ -43,7 +43,9 @@ Python project designed to automate educational platform planning activities.
 - ✅ Automatic progression to the next subject;
 - ✅ Full execution until all planning activities are completed.
 
+<a href="https://github.com/fabiupontopy/Automacao-PlanejamentoDoProfessor_Python">
 https://github.com/fabiupontopy/Automacao-PlanejamentoDoProfessor_Python
+</a>
 
 ### 🏢 System Preparation Automation
 
@@ -53,36 +55,4 @@ Python automation project developed to prepare the daily working environment aut
 
 - ✅ Open Olist Tiny ERP automatically;
 - ✅ Open Products, Purchase Invoices, and Service Orders tabs;
-- ✅ Open Qive automatically;
-- ✅ Open WhatsApp Web automatically;
-- ✅ Perform automatic authentication;
-- ✅ Leave all systems ready for immediate use.
-
-https://github.com/fabiupontopy/Automacao-OlistTiny-Qive-WhatsAppWeb_Python
-
----
-
-## 📫 Contact
-
-📧 **Email:**  
-fj326967@gmail.com
-
-💼 **LinkedIn:**  
-https://linkedin.com/in/fabio-junior-py/
-
----
-
-<!--
-**fabiupontopy/fabiupontopy** is a ✨ special ✨ repository because its README.md (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me:
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- ✅ Open Qive automatically
