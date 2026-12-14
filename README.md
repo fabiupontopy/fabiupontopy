@@ -1,4 +1,4 @@
-# Hello! I'm **Fábio Júnior**, a **Software Engineering Student** and technology enthusiast.
+## Hello! I'm **Fábio Júnior**, a **Software Engineering Student** and technology enthusiast.
 
 I am passionate about software development, process automation, and creating solutions that improve productivity and efficiency.
 
