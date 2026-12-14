@@ -78,6 +78,7 @@ https://github.com/fabiupontopy/Automacao-OlistTiny-Qive-WhatsAppWeb_Python
 📧 **Email:**  
 fj326967@gmail.com
 
-💼 **LinkedIn:**  <a href="https://linkedin.com/in/fabio-junior-py/">
+💼 **LinkedIn:** 
+<a href="https://linkedin.com/in/fabio-junior-py/">
 https://linkedin.com/in/fabio-junior-py/
 </a>
