@@ -1,33 +1,39 @@
-<br>
 ## Hello! I'm **Fábio Júnior**, a **Software Engineering Student** and technology enthusiast.
 
 I am passionate about software development, process automation, and creating solutions that improve productivity and efficiency.
 
 ---
 
-<div align="center">
-<br>
-  
 ## → Programming Language
-  
+
+<div align="center">
+
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
 
+</div>
+
 ---
-<div align="center">
-<br>
-  
+
 ## → Technologies & Tools
 
+<div align="center">
+
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+
 <img src="https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white" alt="PyCharm" />
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=vscode&logoColor=white" alt="VS Code" />
+
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 
 </div>
+
 ---
-  
+
 ## → Featured Projects
 
 ### 📚 Teacher Planning Automation
@@ -55,4 +61,23 @@ Python automation project developed to prepare the daily working environment aut
 
 - ✅ Open Olist Tiny ERP automatically;
 - ✅ Open Products, Purchase Invoices, and Service Orders tabs;
-- ✅ Open Qive automatically
+- ✅ Open Qive automatically;
+- ✅ Open WhatsApp Web automatically;
+- ✅ Perform automatic authentication;
+- ✅ Leave all systems ready for immediate use.
+
+<a href="https://github.com/fabiupontopy/Automacao-OlistTiny-Qive-WhatsAppWeb_Python">
+https://github.com/fabiupontopy/Automacao-OlistTiny-Qive-WhatsAppWeb_Python
+</a>
+
+---
+
+## 📫 Contact
+
+📧 **Email:**  
+fj326967@gmail.com
+
+💼 **LinkedIn:**  
+<a href="https://linkedin.com/in/fabio-junior-py/">
+https://linkedin.com/in/fabio-junior-py/
+</a>
