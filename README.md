@@ -24,6 +24,8 @@ I am passionate about software development, process automation, and creating sol
 
 </div>
 
+</div>
+
 ---
 
 ## → Featured Projects
