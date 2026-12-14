@@ -53,6 +53,7 @@ Python project designed to automate educational platform planning activities.
 https://github.com/fabiupontopy/Automacao-PlanejamentoDoProfessor_Python
 </a>
 
+
 ### 🏢 System Preparation Automation
 
 Python automation project developed to prepare the daily working environment automatically.
@@ -77,7 +78,6 @@ https://github.com/fabiupontopy/Automacao-OlistTiny-Qive-WhatsAppWeb_Python
 📧 **Email:**  
 fj326967@gmail.com
 
-💼 **LinkedIn:**  
-<a href="https://linkedin.com/in/fabio-junior-py/">
+💼 **LinkedIn:**  <a href="https://linkedin.com/in/fabio-junior-py/">
 https://linkedin.com/in/fabio-junior-py/
 </a>
