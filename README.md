@@ -4,7 +4,7 @@ I am passionate about software development, process automation, and creating sol
 
 ---
 
-## → Programming Language
+## Programming Language:
 
 <div align="center">
 
@@ -17,7 +17,7 @@ I am passionate about software development, process automation, and creating sol
 
 ---
 
-## → Technologies & Tools
+## Technologies & Tools:
 
 <div align="center">
 
@@ -33,9 +33,9 @@ I am passionate about software development, process automation, and creating sol
 
 ---
 
-## → Featured Projects
+## Featured Projects
 
-### 📚 Teacher Planning Automation
+### → Teacher Planning Automation
 
 Python project designed to automate educational platform planning activities.
 
@@ -53,7 +53,7 @@ https://github.com/fabiupontopy/Automacao-PlanejamentoDoProfessor_Python
 </a>
 
 
-### 🏢 System Preparation Automation
+### → System Preparation Automation
 
 Python automation project developed to prepare the daily working environment automatically.
 
@@ -72,7 +72,7 @@ https://github.com/fabiupontopy/Automacao-OlistTiny-Qive-WhatsAppWeb_Python
 
 ---
 
-## 📫 Contact
+## 📫 Professional Contact:
 
 📧 **Email:**  fj326967@gmail.com
 
