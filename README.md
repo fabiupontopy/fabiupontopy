@@ -48,8 +48,8 @@ Python project designed to automate educational platform planning activities.
 - ✅ Automatic progression to the next subject;
 - ✅ Full execution until all planning activities are completed.
 
-<a href="https://github.com/fabiupontopy/Automacao-PlanejamentoDoProfessor_Python">
-https://github.com/fabiupontopy/Automacao-PlanejamentoDoProfessor_Python
+<a href="https://github.com/fabiupontopy/Automacao-PlanejamentoDoProfessor_Python" target="_blank">
+    Automacao-PlanejamentoDoProfessor_Python
 </a>
 
 
