@@ -55,7 +55,7 @@ Projeto desenvolvido em Python para automatizar atividades de planejamento em pl
     Sistema de Automação para Planejamento Educacional
 </a>
 
-### → Automação da Inicialização e Preparação de Sistemas
+### → Sistema de Preparação Automatizada de Sistemas
 
 Projeto de automação em Python desenvolvido para preparar automaticamente o ambiente de trabalho diário.
 
@@ -69,7 +69,7 @@ Projeto de automação em Python desenvolvido para preparar automaticamente o am
 - ✅ Disponibilização de todos os sistemas prontos para uso imediato.
 
 <a href="https://github.com/fabiupontopy/Automacao-OlistTiny-Qive-WhatsAppWeb_Python" target="_blank">
-    Automação da Inicialização e Preparação de Sistemas
+    Sistema de Preparação Automatizada de Sistemas
 </a>
 
 ---
