@@ -1,9 +1,9 @@
 <br>
 
-## Olá, Mundo! Me chamo **Fábio Júnior**, sou estudante de **Engenharia de Software.** =)
+## Olá, Mundo! Me chamo **Fábio Júnior.**
 
 <p>
-Sou um curioso por tecnologia, estou sempre aprendendo algo novo e buscando desafios que me ajudem a evoluir.
+Sou estudante de Engenharia de Software, e um curioso por tecnologia. =)
 </p>
 
 ## Linguagens de Programação:
