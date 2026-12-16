@@ -1,7 +1,8 @@
-<h1>
-  Olá, Mundo! 👋<br>
-  Me chamo <strong>Fábio Júnior</strong>.
-</h1>
+<h1>Olá, Mundo! 👋</h1>
+
+<p>
+Me chamo <strong>Fábio Júnior</strong>.
+</p>
     
 Sou estudante de Engenharia de Software, e um curioso por tecnologia. =)
 </p>
