@@ -2,7 +2,7 @@
 
 ## Olá, Mundo! Eu sou **Fábio Júnior**, estudante de **Engenharia de Software** e entusiasta da tecnologia.
 
-<h4>Sou um curioso por tecnologia e inovação, sempre em busca de novos conhecimentos e desafios para aprimorar minhas habilidades.</h4>---
+<h5>Sou um curioso por tecnologia e inovação, sempre em busca de novos conhecimentos e desafios para aprimorar minhas habilidades.</h5>
 
 ## Linguagens de Programação:
 
