@@ -1,10 +1,11 @@
-## Hello! I'm **Fábio Júnior**, a **Software Engineering Student** and technology enthusiast.
 
-I am passionate about software development, process automation, and creating solutions that improve productivity and efficiency.
+## Olá, mundo!
+Me chamo **Fábio Júnior**, sou estudante de **Engenharia de Software** e entusiasta da tecnologia.
 
+Sou um curioso por tecnologia e inovação, sempre em busca de novos conhecimentos e desafios para aprimorar minhas habilidades.
 ---
 
-## Programming Language:
+## Linguagens de Programação:
 
 <div align="center">
 
@@ -13,11 +14,12 @@ I am passionate about software development, process automation, and creating sol
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
 
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" />
+
 </div>
 
 ---
 
-## Technologies & Tools:
+## Tecnologias e Ferramentas:
 
 <div align="center">
 
@@ -33,50 +35,49 @@ I am passionate about software development, process automation, and creating sol
 
 ---
 
-## Featured Projects
+## Projetos em Destaque
 
-### → Teacher Planning Automation
+### → Sistema de Automação para Planejamento Educacional
 
-Python project designed to automate educational platform planning activities.
+Projeto desenvolvido em Python para automatizar atividades de planejamento em plataformas educacionais.
 
-#### Features
+#### Funcionalidades
 
-- ✅ Automatic platform login;
-- ✅ Lesson content replication;
-- ✅ Automatic save operations;
-- ✅ Automatic navigation to the next pending lesson;
-- ✅ Automatic progression to the next subject;
-- ✅ Full execution until all planning activities are completed.
+- ✅ Login automático na plataforma;
+- ✅ Replicação automática de conteúdos das aulas;
+- ✅ Salvamento automático das atividades;
+- ✅ Navegação automática para a próxima aula pendente;
+- ✅ Progressão automática para a próxima disciplina;
+- ✅ Execução completa até a conclusão de todas as atividades de planejamento.
 
 <a href="https://github.com/fabiupontopy/Automacao-PlanejamentoDoProfessor_Python" target="_blank">
     Sistema de Automação para Planejamento Educacional
 </a>
 
+### → Automação da Inicialização e Preparação de Sistemas
 
-### → System Preparation Automation
+Projeto de automação em Python desenvolvido para preparar automaticamente o ambiente de trabalho diário.
 
-Python automation project developed to prepare the daily working environment automatically.
+#### Funcionalidades
 
-#### Features
+- ✅ Abertura automática do Olist Tiny ERP;
+- ✅ Abertura das abas Produtos, Notas de Compra e Ordens de Serviço;
+- ✅ Abertura automática do Qive;
+- ✅ Abertura automática do WhatsApp Web;
+- ✅ Realização automática das autenticações necessárias;
+- ✅ Disponibilização de todos os sistemas prontos para uso imediato.
 
-- ✅ Open Olist Tiny ERP automatically;
-- ✅ Open Products, Purchase Invoices, and Service Orders tabs;
-- ✅ Open Qive automatically;
-- ✅ Open WhatsApp Web automatically;
-- ✅ Perform automatic authentication;
-- ✅ Leave all systems ready for immediate use.
-
-<a href="https://github.com/fabiupontopy/Automacao-OlistTiny-Qive-WhatsAppWeb_Python">
-https://github.com/fabiupontopy/Automacao-OlistTiny-Qive-WhatsAppWeb_Python
+<a href="https://github.com/fabiupontopy/Automacao-OlistTiny-Qive-WhatsAppWeb_Python" target="_blank">
+    Automação da Inicialização e Preparação de Sistemas
 </a>
 
 ---
 
-## 📫 Professional Contact:
+## 📫 Contato Profissional:
 
-📧 **Email:**  fj326967@gmail.com
+📧 **E-mail:**  fj326967@gmail.com
 
-💼 **LinkedIn:** 
-<a href="https://linkedin.com/in/fabio-junior-py/">
-https://linkedin.com/in/fabio-junior-py/
+💼 **LinkedIn:**
+<a href="https://linkedin.com/in/fabio-junior-py/" target="_blank">
+    https://linkedin.com/in/fabio-junior-py/
 </a>
