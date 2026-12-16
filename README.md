@@ -49,7 +49,7 @@ Python project designed to automate educational platform planning activities.
 - ✅ Full execution until all planning activities are completed.
 
 <a href="https://github.com/fabiupontopy/Automacao-PlanejamentoDoProfessor_Python" target="_blank">
-    Automacao-PlanejamentoDoProfessor_Python
+    Sistema de Automação para Planejamento Educacional
 </a>
 
 
